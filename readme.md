@@ -1,4 +1,4 @@
-# pop2gmail-pro
+# pop2gmail
 
 A self-hosted, lightweight Docker solution to synchronize Raw EML emails from POP3 servers (without IMAP or forwarding support) directly to Gmail.
 

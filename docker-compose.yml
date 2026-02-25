@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  popfetch:
+    build: .
+    container_name: popfetch
+    restart: always
+    volumes:
+      - .:/app
+      - ./data:/data
+    environment:
+      - TZ=Asia/Taipei
