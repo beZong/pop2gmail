@@ -197,7 +197,10 @@ docker logs -f popfetch
 # Future Plan
 
 ## Todo
-* [ ] debug switch
+* [x] debug switch
+* [ ] new label handling
+* [ ] json handling
+* [ ] POP Error: b'-ERR over download quota'
 
 ## roadmap 
 * [ ] fetch IMAP source
